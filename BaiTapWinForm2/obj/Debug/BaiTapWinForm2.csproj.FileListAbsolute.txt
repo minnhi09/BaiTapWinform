@@ -1,0 +1,27 @@
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm2\obj\Debug\BaiTapWinForm2.csproj.AssemblyReference.cache
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm2\obj\Debug\BaiTapWinForm2.frmBai1.resources
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm2\obj\Debug\BaiTapWinForm2.Properties.Resources.resources
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm2\obj\Debug\BaiTapWinForm2.csproj.GenerateResource.cache
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm2\obj\Debug\BaiTapWinForm2.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm2\bin\Debug\BaiTapWinForm2.exe.config
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm2\bin\Debug\BaiTapWinForm2.exe
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm2\bin\Debug\BaiTapWinForm2.pdb
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm2\obj\Debug\BaiTapWinForm2.exe
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm2\obj\Debug\BaiTapWinForm2.pdb
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm2\obj\Debug\BaiTapWinForm2.exe.config
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm2\obj\Debug\BaiTapWinForm2.frmChinh.resources
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm2\obj\Debug\BaiTapWinForm2.frmBai2.resources
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm2\obj\Debug\BaiTapWinForm2.frmBai3.resources
+D:\Desktop App\Bai-Tap-WinForm\BaiTapWinForm2\bin\Debug\BaiTapWinForm2.exe.config
+D:\Desktop App\Bai-Tap-WinForm\BaiTapWinForm2\bin\Debug\BaiTapWinForm2.exe
+D:\Desktop App\Bai-Tap-WinForm\BaiTapWinForm2\bin\Debug\BaiTapWinForm2.pdb
+D:\Desktop App\Bai-Tap-WinForm\BaiTapWinForm2\obj\Debug\BaiTapWinForm2.csproj.AssemblyReference.cache
+D:\Desktop App\Bai-Tap-WinForm\BaiTapWinForm2\obj\Debug\BaiTapWinForm2.frmBai1.resources
+D:\Desktop App\Bai-Tap-WinForm\BaiTapWinForm2\obj\Debug\BaiTapWinForm2.frmBai2.resources
+D:\Desktop App\Bai-Tap-WinForm\BaiTapWinForm2\obj\Debug\BaiTapWinForm2.frmBai3.resources
+D:\Desktop App\Bai-Tap-WinForm\BaiTapWinForm2\obj\Debug\BaiTapWinForm2.frmChinh.resources
+D:\Desktop App\Bai-Tap-WinForm\BaiTapWinForm2\obj\Debug\BaiTapWinForm2.Properties.Resources.resources
+D:\Desktop App\Bai-Tap-WinForm\BaiTapWinForm2\obj\Debug\BaiTapWinForm2.csproj.GenerateResource.cache
+D:\Desktop App\Bai-Tap-WinForm\BaiTapWinForm2\obj\Debug\BaiTapWinForm2.csproj.CoreCompileInputs.cache
+D:\Desktop App\Bai-Tap-WinForm\BaiTapWinForm2\obj\Debug\BaiTapWinForm2.exe
+D:\Desktop App\Bai-Tap-WinForm\BaiTapWinForm2\obj\Debug\BaiTapWinForm2.pdb

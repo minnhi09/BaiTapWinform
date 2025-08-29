@@ -1,0 +1,14 @@
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm\bin\Debug\BaiTapWinForm.exe.config
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm\bin\Debug\BaiTapWinForm.exe
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm\bin\Debug\BaiTapWinForm.pdb
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm\obj\Debug\BaiTapWinForm1.csproj.AssemblyReference.cache
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm\obj\Debug\BaiTapWinForm.exe.config
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm\obj\Debug\BaiTapWinForm.frmBai1.resources
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm\obj\Debug\BaiTapWinForm.frmBai2.resources
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm\obj\Debug\BaiTapWinForm.frmBai3.resources
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm\obj\Debug\BaiTapWinForm.frmChinh.resources
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm\obj\Debug\BaiTapWinForm.Properties.Resources.resources
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm\obj\Debug\BaiTapWinForm1.csproj.GenerateResource.cache
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm\obj\Debug\BaiTapWinForm1.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm\obj\Debug\BaiTapWinForm.exe
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapWinForm\obj\Debug\BaiTapWinForm.pdb

@@ -1,0 +1,29 @@
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\bin\Debug\BaiTapThietKe1.exe.config
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\bin\Debug\BaiTapThietKe1.exe
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\bin\Debug\BaiTapThietKe1.pdb
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.csproj.AssemblyReference.cache
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.frmBai1.resources
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.frmBai2.resources
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.frmBai3.resources
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.frmChinh.resources
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.Properties.Resources.resources
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.csproj.GenerateResource.cache
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.exe
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.pdb
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.exe.config
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.frmBai4.resources
+D:\Desktop App\Bai-Tap-WinForm\BaiTapThietKe1\bin\Debug\BaiTapThietKe1.exe.config
+D:\Desktop App\Bai-Tap-WinForm\BaiTapThietKe1\bin\Debug\BaiTapThietKe1.exe
+D:\Desktop App\Bai-Tap-WinForm\BaiTapThietKe1\bin\Debug\BaiTapThietKe1.pdb
+D:\Desktop App\Bai-Tap-WinForm\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.csproj.AssemblyReference.cache
+D:\Desktop App\Bai-Tap-WinForm\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.frmBai1.resources
+D:\Desktop App\Bai-Tap-WinForm\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.frmBai2.resources
+D:\Desktop App\Bai-Tap-WinForm\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.frmBai3.resources
+D:\Desktop App\Bai-Tap-WinForm\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.frmBai4.resources
+D:\Desktop App\Bai-Tap-WinForm\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.frmChinh.resources
+D:\Desktop App\Bai-Tap-WinForm\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.Properties.Resources.resources
+D:\Desktop App\Bai-Tap-WinForm\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.csproj.GenerateResource.cache
+D:\Desktop App\Bai-Tap-WinForm\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.csproj.CoreCompileInputs.cache
+D:\Desktop App\Bai-Tap-WinForm\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.exe
+D:\Desktop App\Bai-Tap-WinForm\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.pdb

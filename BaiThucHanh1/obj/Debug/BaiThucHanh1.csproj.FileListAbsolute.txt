@@ -1,0 +1,11 @@
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiThucHanh1\obj\Debug\BaiThucHanh1.csproj.AssemblyReference.cache
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiThucHanh1\obj\Debug\BaiThucHanh1.MainForm.resources
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiThucHanh1\obj\Debug\BaiThucHanh1.Properties.Resources.resources
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiThucHanh1\obj\Debug\BaiThucHanh1.csproj.GenerateResource.cache
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiThucHanh1\obj\Debug\BaiThucHanh1.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiThucHanh1\bin\Debug\BaiThucHanh1.exe.config
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiThucHanh1\bin\Debug\BaiThucHanh1.exe
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiThucHanh1\bin\Debug\BaiThucHanh1.pdb
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiThucHanh1\obj\Debug\BaiThucHanh1.exe
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiThucHanh1\obj\Debug\BaiThucHanh1.pdb
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiThucHanh1\obj\Debug\BaiThucHanh1.exe.config
